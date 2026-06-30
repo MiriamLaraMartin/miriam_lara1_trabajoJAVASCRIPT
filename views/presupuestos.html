@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/jpeg" href="../assets/images/playa.jpg">
+    <title>ViajesPardo</title>
+</head>
+<body class="clase-viajes">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">ViajesPardo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../views/galeria.html">Destinos</a>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link active" href="#">Presupuestos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../views/contacto.html">Contacto</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+        <h1>¡A un paso de tu mejor viaje!</h1>
+        <p>Rellena el formulario y consulta los mejores precios</p>
+
+        <a href="#contenido" class="scroll-down" aria-label="Bajar al contenido">
+            <div class="arrow-circle">
+                <div class="arrow-down"></div>
+            </div>
+        </a>
+</section>
+
+<section class="mt-5">
+    <h2 class="tituloPresupuesto text-center text-shadow ">¿Tienes dudas?</h2>
+    <h3 class="textoColor text-center fs-4 text-shadow ">¡Rellena el formulario y nos pondremos en contacto contigo!</h3>
+</section>
+<div class="contenedor-form">
+<form class="form" id="formulario">
+        <div class="input-contenedor">
+            <label for="nombre">Nombre de usuario</label>
+            <input type="text" id="nombre" name="nombre">
+            <span class="error" id="nombreError"></span>
+        </div>
+        <div class="input-contenedor">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido">
+            <span class="error" id="apellidoError"></span>
+        </div>
+        <div class="input-contenedor">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono">
+            <span class="error" id="telefonoError"></span>
+        </div>
+        <div class="input-contenedor">
+            <label for="email">Correo Electrónico</label>
+            <input type="email" id="email" name="email">
+            <span class="error" id="emailError"></span>
+        </div>
+
+
+<section class="mt-5">
+    <h2 class="tituloPresupuesto text-center text-shadow ">¡ELIGE TU DESTINO!</h2>
+    <h3 class="textoColor text-center fs-4 text-shadow ">¡Estás a un paso de hacerlo realidad!</h3>
+</section>
+
+
+<div class="formulario-presupuesto">
+<label for="seleccion-producto">Selecciona un destino:</label>
+<select name="seleccion-producto" id="seleccion-producto" required>
+    <option value="">--Selecciona--</option>
+    <option value="Destino1:1000">Egipto 1000€</option>
+    <option value="Destino2:1800">Japón 1800€</option>
+    <option value="Destino3:1900">Suiza 1900€</option>
+    <option value="Destino4:2000">Noruega 2000€</option>
+    <option value="Destino5:2100">Irlanda 2100€</option>
+    <option value="Destino6:2800">Maldivas 2800€</option>
+    <option value="Destino7:3100">Kenia 3100€</option>
+    <option value="Destino8:3600">México 3600€</option>
+    <option value="Destino9:3900">Tailandia 3900€</option>
+    <option value="Destino10:4100">Nueva York 4100€</option>
+    <option value="Destino11:4500">Cánada 4500€</option>
+    <option value="Destino12:6000">China 6000€</option>
+</select>
+<button type="button" id="añadir-al-carrito">Añadir al carrito</button>
+
+
+<div class="extras">
+    <h2 class="titulo-extras">Extras</h2>
+    <label>
+        <input type="checkbox" class="checkbox-extra" value="Todo incluido:200">Todo incluido (200€)
+    </label>
+
+    <label>
+        <input type="checkbox" class="checkbox-extra" value="Media pension:150">Media pensión (150€)
+    </label>
+
+    <label>
+        <input type="checkbox" class="checkbox-extra" value="Pension completa:100">Pensión completa (100€)
+    </label>
+</div>
+
+
+
+<div class="carrito" id="contenedor-carrito">
+    <h2>Carrito</h2>
+    <div id="articulos-carrito"></div>
+</div>
+
+
+<div class="descuento">
+    <h2 class="titulo-descuento">Descuentos</h2>
+    <label>
+        Días de estancia (10, 20 o 30):
+        <input type="number" id="dias" name="descuento" value="10" min="10" max="30" step="10">
+    </label>
+
+    <p id="resultado-descuento">Descuento aplicado: 10%</p>
+</div>
+
+
+
+<p class="total" id="total-final">Total final: 0€</p>
+
+<div class="apartado-envio">
+    <label for="privacidad">
+        <input type="checkbox" id="privacidad" name="privacidad" required>
+        Acepto las <a href="../assets/docs/Cond-priv.pdf" target="_blank" class="link-pdf">condiciones de privacidad</a>
+    </label>
+
+    <p>*Los precios base de los destinos incluyen un 10% de descuento que deben marcar. Si aplicas un 20% a tu viaje, el día te sale a 80€. Si te quedas 30 días disfrutarás del máximo ahorro a tan solo 70€ al día.</p>
+    
+
+    <button type="submit" id="botonEnviar">Enviar Formulario</button>
+    
+</div>
+</div>
+</form>
+</div>
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section social-media">
+      <p class="h4"><strong>Síguenos</strong></p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://es.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-section company-address">
+      <span class="h4"><strong>Nuestro contacto</strong></span>
+      <p>601234567</p>
+      <p>912345678</p>
+    </div>
+
+    <div class="footer-section legal-notice">
+      <p class="h4"><strong>Legal</strong></p>
+      <ul>
+        <li><a href="../assets/docs/aviso-legal.pdf" target="_blank">Aviso Legal</a></li>
+        <li><a href="../assets/docs/pol-priv.pdf">Política de Privacidad</a></li>
+        <li><a href="../assets/docs/Cookies.pdf">Política de Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 ViajesPardo S.L. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="../js/form.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

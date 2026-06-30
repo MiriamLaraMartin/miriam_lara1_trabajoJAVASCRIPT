@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="./js/funciones.js" defer></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/jpeg" href="images/playa.jpg">
+    <title>ViajesPardo</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">ViajesPardo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./views/galeria.html">Destinos</a>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link" href="./views/presupuestos.html">Presupuestos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./views/contacto.html">Contacto</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<section id="inicio" class="hero-section d-flex align-items-center text-center text-white">
+        <div class="container hero-content">
+            <h1 class="display-3 fw-bold">DESTINOS VACACIONALES ÚNICOS</h1>
+            <p class="lead">El lugar que puedas imaginar, nosotros lo conseguimos.</p>
+            <a href="./views/galeria.html" class="btn btn-primary btn-lg mt-3">Ver destinos</a>
+        </div>
+</section>
+
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container my-5">
+            <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="fw-bold mb-4">El paraíso está más cerca de lo que imaginas.</h2>
+                    <p class="text-muted">Desde escapadas paradisíacas hasta aventuras exclusivas, hacemos que cada viaje sea perfecto para ti.</p>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="card p-3 mb-3">
+                        <h3>SUEÑA Y DESCUBRE</h3>
+                        <p>Playas de arena blanca, aguas cristalinas y rincones secretos que te harán desconectar de todo.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 mb-3">
+                        <h3>VIVE Y EXPLORA</h3>
+                        <p>Viaja más allá de lo típico y pierdete en montañas y selvas impresionantes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 mb-3">
+                        <h3>DESCONECTA Y ADÉNTRATE</h3>
+                        <p>Camina por senderos ocultos y duerme bajo las estrellas infinitas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 mb-3">
+                        <h3>SABOREA Y APRENDE</h3>
+                        <p>Sumérgete en tradiciones, mercados y descubre otro mundo de sabores.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 mb-3">
+                        <h3>SIENTE Y EMOCIÓNATE</h3>
+                        <p>Encuentra tu lugar en el mundo que transforman tu manera de vivir.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 mb-3">
+                        <h3>CONECTA Y DÉJATE LLEVAR</h3>
+                        <p>Conecta con culturas únicas y crea recuerdos que van mucho más allá de una simple foto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="row text-center">
+                <div class="col-12">
+                    <h2 class="fw-bold mb-4 mt-5">Conoce a <s>nuestros</s> <u>tus</u> especialistas aventureros</h2>
+                    <p class="text-muted mb-2">Nuestros especialistas son nuestro alma.</p>
+                    <p class="text-muted mb-2">Si hablamos sobre algo es porque lo conocemos bien.</p>
+                    <p class="text-muted">Pero por encima de todo, somos personas que cuidan de personas. Nos esforzamos por hacer de tu sueño tu próximo destino.</p>
+                </div>
+    </div>
+
+<div class="card-group">
+  <div class="card">
+    <img src="./assets/images/chica_montaña.png" class="card-img-top" alt="Chica con los brazos abiertos encima de una montaña y detrás unas cataratas." width="500" height="280">
+    <div class="card-body">
+      <h3 class="card-title h5">Sonia de Cancún</h3>
+      <p class="card-text">Sonia es y será vuestra guía en Cancún. LLeva 14 años allí y 7 trabajando con nosotros. Nadie mejor que ella para guiarte de forma segura en los pueblos y actividades.</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./assets/images/chico_japon.png" class="card-img-top" alt="Chico sentado en las calles de Japón." width="500" height="280">
+    <div class="card-body">
+      <h3 class="card-title h5">Lucas de Asia</h3>
+      <p class="card-text">Lucas es mitad español, mitad japonés. Lleva 8 años viviendo en Tokio y es el guía perfecto para perderle el meido al idioma y al choque cultural. Su meta es que dejes de sentirte como un turista y entiendas de verdad las costumbres y estilo de vida joponés.</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./assets/images/chica_playa.png" class="card-img-top" alt="Chica sentada en una playa con casitas de madera detrás." width="500" height="280">
+    <div class="card-body">
+      <h3 class="card-title h5">Lidia de Maldivas</h3>
+      <p class="card-text">Lidia cambió la ciudad por las playas de Maldivas hace 4 años. Como instructora de snorkel y apasionada del óceano, su misión es decubrirte el mundo submarino, lugares secretos y asegurarse de quevivas la verdadera vida isleña descalza sobre la arena.</p>
+    </div>
+  </div>
+</div>
+
+<div class="card-group">
+  <div class="card">
+    <img src="./assets/images/chica_laponia.png" class="card-img-top" alt="Chica con los brazos abiertos encima de una montaña y detrás unas cataratas." width="500" height="280">
+    <div class="card-body">
+      <h3 class="card-title h5">Helena de Finlandia</h3>
+      <p class="card-text">Helena es experta en rutas de senderismo y caza de auroras boreales, su misión es que descubras la magia del norte lo más auténtica posible.</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./assets/images/chico_safari.jpg" class="card-img-top" alt="Chico sentado en las calles de Japón." width="500" height="280">
+    <div class="card-body">
+      <h3 class="card-title h5">David de África</h3>
+      <p class="card-text">David lleva 7 años organizando safaris por el corazón de kenia y Tanzania. Naide como él para rastrear a los más grandes de la sabana. </p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./assets/images/chica_america.jpg" class="card-img-top" alt="Chica sentada en una playa con casitas de madera detrás." width="500" height="280">
+    <div class="card-body">
+      <h3 class="card-title h5">Miriam de Ámerica</h3>
+      <p class="card-text">Miriam lleva más de una década cruzando todo Ámerica, y conoce cada rincón y parques naturales más impresionantes, tú viaje será de película y no te perderás nada del sueño americano.</p>
+    </div>
+  </div>
+</div>
+
+<section id="seccion-noticias">
+  <h2 class="mt-5 mb-4">Últimas noticias para nuestros aventureros</h2>
+  <div id="contenedor-noticias"></div>
+</section>
+
+<div class="row text-center">
+    <div class="mt-5 mb-4 col-12">
+        <h2 class="fw-bold mb-4">Algunos de nuestros destinos</h2>
+    </div>
+</div>
+
+
+<div class="row justify-content-center">
+    
+    <div class="col-12 col-md-4 mb-4">
+        <div class="card" style="width: 100%;">
+            <img src="./assets/images/safari.png" class="card-img-top" alt="Animales y un coche 4x4." width="500" height="450">
+            <div class="card-body">
+                <h3 class="card-title h5">Safari por Kenia</h3>
+                <p class="card-text">Un viaje inolvidable viendo la fauna en su habitat natural, consulta precios y excursiones.</p>
+                <span class="badge text-bg-dark">Desde 1.500€</span>
+                <a href="./views/presupuestos.html" class="btn btn-primary">Ver presupuesto</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 mb-4">
+        <div class="card" style="width: 100%;">
+            <img src="./assets/images/playa.jpg" class="card-img-top" alt="Playa paradisiaca." width="500" height="450">
+            <div class="card-body">
+                <h3 class="card-title h5">Descanso en Maldivas</h3>
+                <p class="card-text">Un viaje para descansar y reconectar con uno mismo en un paraíso.</p>
+                <span class="badge text-bg-dark">Desde 2.000€</span>
+                <a href="./views/presupuestos.html" class="btn btn-primary">Ver presupuesto</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 mb-4">
+        <div class="card" style="width: 100%;">
+            <img src="./assets/images/tailandia.png" class="card-img-top" alt="Templo tailandes con un lago." width="500" height="450">
+            <div class="card-body">
+                <h3 class="card-title h5">Tailandia sin límites</h3>
+                <p class="card-text">Todo incluido para que exprimas Tailandia al máximo.</p>
+                <span class="badge text-bg-dark">Desde 3.200€</span>
+                <a href="./views/presupuestos.html" class="btn btn-primary">Ver presupuesto</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    
+    <div class="col-12 col-md-4 mb-4">
+        <div class="card" style="width: 100%;">
+            <img src="./assets/images/nuevayork.jpg" class="card-img-top" alt="Animales y un coche 4x4." width="500" height="450">
+            <div class="card-body">
+                <h3 class="card-title h5">Nueva York sin límites</h3>
+                <p class="card-text">Visita Nueva York y alrededores, excursión en helicoptero y estatua de la libertad.</p>
+                <span class="badge text-bg-dark">Desde 3.000€</span>
+                <a href="./views/presupuestos.html" class="btn btn-primary">Ver presupuesto</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 mb-4">
+        <div class="card" style="width: 100%;">
+            <img src="./assets/images/noruega.png" class="card-img-top" alt="Playa paradisiaca." width="500" height="450">
+            <div class="card-body">
+                <h3 class="card-title h5">Frío en Noruega</h3>
+                <p class="card-text">Un viaje apasionante e inolvidable que no se te puede olvidar los guantes.</p>
+                <span class="badge text-bg-dark">Desde 2.500€</span>
+                <a href="./views/presupuestos.html" class="btn btn-primary">Ver presupuesto</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 mb-4">
+        <div class="card" style="width: 100%;">
+            <img src="./assets/images/egipto2.png" class="card-img-top" alt="Templo tailandes con un lago." width="500" height="450">
+            <div class="card-body">
+                <h3 class="card-title h5">Recorrido por Egipto</h3>
+                <p class="card-text">Todo incluido, barco y ciudades extraordinarias que visitar.</p>
+                <span class="badge text-bg-dark">Desde 1.324€</span>
+                <a href="./views/presupuestos.html" class="btn btn-primary">Ver presupuesto</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+  <nav class="nav-tabs mt-5">
+    <a href="views/galeria.html" class="tab active">Más buscados</a>
+    <a href="views/galeria.html" class="tab">Viajes en pareja</a>
+    <a href="views/galeria.html" class="tab">Destinos de playa</a>
+    <a href="views/galeria.html" class="tab">Destinos con historia</a>
+    <a href="views/galeria.html" class="tab">Destinos para desconectar</a>
+</nav>
+
+<div class="mega-menu-panel">
+    
+    <div class="menu-column">
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">En familia</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">En pareja</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Lunas de miel</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Viajes de lujo</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+    </div>
+
+    <div class="menu-column">
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Viajes de autor</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Auroras boreales</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">EEUU</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Tailandia</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+    </div>
+
+    <div class="menu-column">
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Japón</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Egipto</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Safaris</span>
+            <span class="menu-subtitle">Experiencia</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Bali</span>
+            <span class="menu-subtitle">Punto de interés</span>
+        </a>
+    </div>
+
+    <div class="menu-column">
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Maldivas</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Tanzania</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Polinesia</span>
+            <span class="menu-subtitle">Destino</span>
+        </a>
+        <a href="./views/galeria.html" class="menu-item">
+            <span class="menu-title">Viajes Outlet</span>
+            <span class="menu-subtitle">Ofertas</span>
+        </a>
+    </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section social-media">
+      <p class="h4"><strong>Síguenos</strong></p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://es.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-section company-address">
+      <span class="h4"><strong>Nuestro contacto</strong></span>
+      <p>601234567</p>
+      <p>912345678</p>
+    </div>
+
+    <div class="footer-section legal-notice">
+      <p class="h4"><strong>Legal</strong></p>
+      <ul>
+        <li><a href="./assets/docs/aviso-legal.pdf" target="_blank">Aviso Legal</a></li>
+        <li><a href="./assets/docs/pol-priv.pdf">Política de Privacidad</a></li>
+        <li><a href="./assets/docs/Cookies.pdf">Política de Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 ViajesPardo S.L. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

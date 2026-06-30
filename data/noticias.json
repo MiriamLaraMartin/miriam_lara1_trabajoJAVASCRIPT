@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "¡Los 5 destinos favortios de 2026!",
+    "fecha": "Actualizado el 23 de junio, 2026",
+    "contenido": "Los viajeros más exigentes prefieren Japón, Australia, Kenia, Maldivas y Canadá."
+  },
+  {
+    "id": 2,
+    "titulo": "Las mejores apps de traducción sin internet",
+    "fecha": "Actualizado el 20 de junio, 2026",
+    "contenido": "Nuestros viajeros recomiendan la app de DeepL y SayHi para cualquier lugar al que viajes."
+  },
+  {
+   "id": 2,
+    "titulo": "Nuevas políticas de equipaje de mano",
+    "fecha": "Actualizado el 11 de junio, 2026",
+    "contenido": "Las aerolíneas con las que viajamos ahora tienen nueva normativa de equipaje de mano." 
+  },
+  {
+    "id": 2,
+    "titulo": "Trenes nocturnos, la mejor vía para conectar países.",
+    "fecha": "Actualizado el 5 de mayo, 2026",
+    "contenido": "ADDEuropa ha implementado los trenes nocturnos al alcance de todos, disponibles en nuestros viajes."
+  }
+]
